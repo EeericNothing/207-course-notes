@@ -19,7 +19,7 @@ class NavigatorTest {
   @Test
   void navigatorUsesTheTransitStrategy() {
     Navigator navigator = new Navigator(new TransitDirections());
-    assertEquals("", navigator.getDirections("Ottawa"));
+    assertEquals("Take transit to Ottawa", navigator.getDirections("Ottawa"));
   }
 
   @Test
